@@ -1,8 +1,4 @@
-In this project, let's build a **Money Manager** app by applying the concepts we have learned till now.
 
-### Refer to the image below:
-
-<br/>
 PROJECT URL : https://mymonymanager07.ccbp.tech/
 <br/>
 
